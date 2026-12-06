@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Travel Edit | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a class="brand" href="index.html">The Travel Edit</a>
+
+            <div class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="detail.html">Details</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="darkMode" type="button" aria-pressed="false">
+                    Dark mode
+                </button>
+
+                <span aria-live="polite">
+                    Saved: <span id="savedCount">0</span>
+                </span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero section -->
+        <section class="hero">
+            <p>Explore. Discover. Experience.</p>
+            <h1>Discover your next adventure.</h1>
+            <p>Find beautiful destinations around the world and start planning your next getaway.</p>
+            <a href="#destinations" class="explore-btn">
+                Explore destinations
+            </a>
+        </section>
+
+        <!-- Destination cards -->
+        <section id="destinations" class="container">
+            <h2>Explore the world</h2>
+            <p>From peaceful beaches to unforgettable cities, find a destination that inspires you.</p>
+
+            <!-- Cards will be generated using JavaScript -->
+            <div id="destinationCards" class="row"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 The Travel Edit</p>
+        <p>Discover somewhere new.</p>
+        <a href="contact.html">Contact us</a>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

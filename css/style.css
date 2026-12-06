@@ -438,3 +438,27 @@ textarea:focus-visible {
     width: 100%;
     height: 100%;
 }
+
+/* Mobile navigation drawer */
+.drawer-body .nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 767px) {
+    #mobileMenu {
+        background-color: var(--primary);
+        color: var(--white);
+    }
+
+    .drawer-body .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+.drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}

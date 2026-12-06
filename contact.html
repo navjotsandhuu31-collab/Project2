@@ -10,27 +10,45 @@
 
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a class="brand" href="index.html">The Travel Edit</a>
+   <header>
+    <nav class="navbar md:navbar-expand">
+        <a class="brand" href="index.html">The Travel Edit</a>
 
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="detail.html">Details</a>
-                <a href="contact.html" aria-current="page">Contact</a>
-            </div>
+        <button type="button" class="navbar-toggler"
+            data-bs-toggle="drawer"
+            data-bs-target="#mobileMenu"
+            aria-controls="mobileMenu"
+            aria-label="Open navigation">
+            Menu
+        </button>
 
-            <div class="nav-actions">
-                <button id="darkMode" type="button" aria-pressed="false">
-                    Dark mode
+        <dialog class="md:drawer drawer-end" id="mobileMenu"
+            aria-labelledby="menuTitle">
+
+            <div class="drawer-header">
+                <h2 id="menuTitle">Menu</h2>
+                <button type="button" data-bs-dismiss="drawer">
+                    Close
                 </button>
-
-                <span aria-live="polite">
-                    Saved: <span id="savedCount">0</span>
-                </span>
             </div>
-        </nav>
-    </header>
+
+            <div class="drawer-body">
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="detail.html">Details</a>
+                    <a href="contact.html" aria-current="page">Contact</a>
+                </div>
+            </div>
+        </dialog>
+
+        <div class="nav-actions">
+            <button id="darkMode" type="button" aria-pressed="false">
+                Dark mode
+            </button>
+            <span aria-live="polite">Saved: <span id="savedCount">0</span></span>
+        </div>
+    </nav>
+</header>
 
     <main class="container">
 
@@ -115,7 +133,7 @@
         <a href="contact.html">Contact us</a>
     </footer>
    
-    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
     <script src="js/data.js"></script>
     <script src="js/main.js"></script>
 

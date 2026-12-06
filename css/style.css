@@ -481,3 +481,13 @@ textarea:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+
+/* Custom Bootstrap primary colours */
+:root {
+    --bs-primary-base: #23483e;
+    --bs-primary-bg: #23483e;
+    --bs-primary-border: #23483e;
+    --bs-primary-contrast: #ffffff;
+    --bs-primary-fg: #23483e;
+    --bs-primary-focus-ring: #c5a47e;
+}

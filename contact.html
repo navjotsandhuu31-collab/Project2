@@ -63,28 +63,28 @@
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="firstName">First name</label>
-                        <input type="text" id="firstName"
-                               name="firstName" required>
+                        <label class="form-label" for="firstName">First name</label>
+                        <input class="form-control" type="text" id="firstName"
+                            name="firstName" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="lastName">Last name</label>
-                        <input type="text" id="lastName"
-                               name="lastName" required>
+                        <label class="form-label" for="lastName">Last name</label>
+                        <input class="form-control" type="text" id="lastName"
+                                name="lastName" required>
                     </div>
                 </div>
 
                 <div class="form-group">
-                    <label for="email">Email address</label>
-                    <input type="email" id="email"
-                           name="email" required>
+                    <label class="form-label" for="email">Email address</label>
+                    <input class="form-control" type="email" id="email"
+                            name="email" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="topic">What can we help you with?</label>
+                    <label class="form-label" for="topic">What can we help you with?</label>
 
-                    <select id="topic" name="topic" required>
+                    <select class="form-control" id="topic" name="topic" required>
                         <option value="">Select a topic</option>
                         <option value="destination">Destination information</option>
                         <option value="planning">Travel planning</option>
@@ -94,12 +94,12 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="message">Your message</label>
+                    <label class="form-label" for="message">Your message</label>
 
-                    <textarea id="message" name="message"
-                              rows="6" maxlength="300"
-                              aria-describedby="characterCount"
-                              required></textarea>
+                    <textarea class="form-control" id="message" name="message"
+                            rows="6" maxlength="200"
+                            aria-describedby="characterCount"
+                            required></textarea>
 
                     <p id="characterCount" aria-live="polite">
                         0 / 200 characters
@@ -115,7 +115,7 @@
                     </label>
                 </div>
 
-                <button class="send-btn" type="submit">
+                <button class="send-btn btn-solid theme-primary" type="submit">
                     Send message
                 </button>
 

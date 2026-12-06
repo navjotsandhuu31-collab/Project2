@@ -81,3 +81,107 @@ if (destinationCards) {
         savedCount.textContent = savedDestinations.size;
     });
 }
+// Display information for the selected destination
+function displayDetails() {
+    const detailSection = document.getElementById("destinationDetail");
+
+    if (!detailSection) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const id = Number(params.get("id"));
+
+    const destination = destinations.find(item => item.id === id)
+        || destinations[0];
+
+    document.title = `${destination.title} | The Travel Edit`;
+
+    detailSection.innerHTML = `
+        <h1>${destination.title}, ${destination.country}</h1>
+        <p>Discover your next travel experience.</p>
+
+        <div class="detail-layout">
+
+            <div class="detail-main">
+                <img class="detail-image"
+                     src="${destination.image}"
+                     alt="Travel destination in ${destination.title}">
+
+                <h2>Destination overview</h2>
+                <p>${destination.description}</p>
+
+                <div id="extraInfo" hidden>
+                    <p>Take time to explore the local culture,
+                    discover new experiences and enjoy the scenery
+                    at your own pace.</p>
+                </div>
+
+                <button id="readMore" type="button"
+                        aria-expanded="false"
+                        aria-controls="extraInfo">
+                    Read more
+                </button>
+            </div>
+
+            <aside class="travel-info">
+                <h2>Travel information</h2>
+
+                <div class="info-grid">
+                    <strong>Country</strong>
+                    <span>${destination.country}</span>
+
+                    <strong>Category</strong>
+                    <span>${destination.category}</span>
+
+                    <strong>Best season</strong>
+                    <span>${destination.season}</span>
+
+                    <strong>Trip length</strong>
+                    <span>${destination.duration}</span>
+                </div>
+            </aside>
+
+        </div>
+    `;
+
+    const readMore = document.getElementById("readMore");
+    const extraInfo = document.getElementById("extraInfo");
+
+    // Show or hide additional information
+    readMore.addEventListener("click", () => {
+        extraInfo.hidden = !extraInfo.hidden;
+
+        readMore.textContent = extraInfo.hidden
+            ? "Read more" : "Show less";
+
+        readMore.setAttribute(
+            "aria-expanded", String(!extraInfo.hidden)
+        );
+    });
+}
+
+displayDetails();
+// Live character counter
+const message = document.getElementById("message");
+const characterCount = document.getElementById("characterCount");
+
+if (message && characterCount) {
+    message.addEventListener("input", () => {
+        characterCount.textContent =
+            `${message.value.length} / 300 characters`;
+    });
+}
+
+// Contact form submission
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", event => {
+        event.preventDefault();
+
+        document.getElementById("formStatus").textContent =
+            "Thank you! Your form is complete. This is a demonstration website.";
+
+        contactForm.reset();
+        characterCount.textContent = "0 / 300 characters";
+    });
+}

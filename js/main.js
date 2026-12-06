@@ -167,7 +167,7 @@ const characterCount = document.getElementById("characterCount");
 if (message && characterCount) {
     message.addEventListener("input", () => {
         characterCount.textContent =
-            `${message.value.length} / 300 characters`;
+            `${message.value.length} / 200 characters`;
     });
 }
 
@@ -182,6 +182,6 @@ if (contactForm) {
             "Thank you! Your form is complete. This is a demonstration website.";
 
         contactForm.reset();
-        characterCount.textContent = "0 / 300 characters";
+        characterCount.textContent = "0 / 200 characters";
     });
 }

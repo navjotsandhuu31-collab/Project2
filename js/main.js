@@ -5,7 +5,9 @@ function displayDestinations() {
     if (!destinationCards) return;
 
     destinationCards.innerHTML = destinations.map(destination => `
-        <article class="destination-card">
+        <div class="col-12 md:col-6 lg:col-4">
+    <article class="destination-card card">
+
             <img src="${destination.image}"
                  alt="Travel destination in ${destination.title}">
 
@@ -30,7 +32,8 @@ function displayDestinations() {
                     </button>
                 </div>
             </div>
-        </article>
+       </article>
+</div>
     `).join("");
 }
 
@@ -99,9 +102,9 @@ function displayDetails() {
         <h1>${destination.title}, ${destination.country}</h1>
         <p>Discover your next travel experience.</p>
 
-        <div class="detail-layout">
+        <div class="detail-layout row">
 
-            <div class="detail-main">
+            <div class="detail-main col-12 md:col-8">
                 <img class="detail-image"
                      src="${destination.image}"
                      alt="Travel destination in ${destination.title}">
@@ -122,7 +125,7 @@ function displayDetails() {
                 </button>
             </div>
 
-            <aside class="travel-info">
+            <aside class="travel-info col-12 md:col-4">
                 <h2>Travel information</h2>
 
                 <div class="info-grid">

@@ -426,3 +426,15 @@ textarea:focus-visible {
         padding: 20px;
     }
 }
+/* Bootstrap destination grid */
+#destinationCards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    row-gap: 24px;
+}
+
+.destination-card {
+    width: 100%;
+    height: 100%;
+}

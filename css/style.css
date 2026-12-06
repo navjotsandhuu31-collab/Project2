@@ -462,3 +462,22 @@ textarea:focus-visible {
     align-items: center;
     gap: 20px;
 }
+
+/* Fix destination detail layout */
+.detail-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+.detail-main,
+.travel-info {
+    width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 767px) {
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+}

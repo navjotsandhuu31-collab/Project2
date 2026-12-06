@@ -248,3 +248,16 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+/* Saved destination button */
+
+.save-btn.saved {
+    background-color: #23483e;
+    color: #ffffff;
+    border-color: #23483e;
+}
+
+[data-bs-theme="dark"] .save-btn.saved {
+    background-color: #c5a47e;
+    color: #182420;
+    border-color: #c5a47e;
+}

@@ -40,7 +40,22 @@ to create a calm and welcoming travel theme.
 
 ## Image Credits
 
-Images obtained from Google. 
+Images obtained from Google.
+- Lake Bled, Slovenia: https://www.fabionodariphoto.com/en/slovenia-itinerary-lake-bled-bohinj/
+
+- Cappadocia, Türkiye: https://www.tripadvisor.ca/Tourism-g297980-Cappadocia-Vacations.html
+
+- Chefchaouen, Morocco: https://www.tripadvisor.ca/Attraction_Review-g304013-d1751665-Reviews-Chefchaouen_Medina-Chefchaouen_Tanger_Tetouan_Al_Hoceima.html
+
+- Madeira, Portugal: https://www.expedia.ca/Things-To-Do-In-Porto-Moniz.d6055457.Travel-Guide-Activities
+
+- Hokkaido, Japan: https://www.trip.com/moments/detail/asahikawa-14547-131506405/
+
+- Udaipur, India: https://www.ca.kayak.com/Udaipur.58595.guide
+
+- Amalfi Coast, Italy: https://littlewanderbook.com/category/amalfi-kust/
+
+- Banff, Canada: https://www.kkday.com/en/product/913285 
 
 ## AI Assistance
 

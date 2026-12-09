@@ -36,7 +36,7 @@ const destinations = [
         country: "Portugal",
         category: "Nature",
         description: "Explore green mountains, coastal villages and scenic walking trails.",
-        image: "images/madeira.jpg",
+        image: "images/Madeira.jpg",
         season: "April to October",
         duration: "5-7 days"
     },
@@ -46,7 +46,7 @@ const destinations = [
         country: "Japan",
         category: "Nature",
         description: "Visit colourful flower fields, peaceful lakes and natural hot springs.",
-        image: "images/hokkaido.jpg",
+        image: "images/Hokkaido.jpg",
         season: "June to August",
         duration: "5-7 days"
     },
@@ -56,7 +56,7 @@ const destinations = [
         country: "India",
         category: "Culture",
         description: "Discover historic palaces, traditional architecture and beautiful lakes.",
-        image: "images/udaipur.jpg",
+        image: "images/Udaipur.jpg",
         season: "October to March",
         duration: "3-4 days"
     },
